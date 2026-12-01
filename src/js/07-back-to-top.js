@@ -1,7 +1,7 @@
 ;(function () {
   'use strict'
 
-  let button = document.querySelector('.back-to-top')
+  const button = document.querySelector('.back-to-top')
   if (!button) return
 
   function update () {
