@@ -35,6 +35,8 @@ jobs:
         uses: ./.github/actions/build-setup
       - name: Bundle documentation theme
         run: npm run bundle
+      - name: Build preview
+        run: npm run preview:build
       - name: Upload bundle
         uses: actions/upload-artifact@v7
         with:
